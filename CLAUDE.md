@@ -35,9 +35,10 @@ Michelle (Michaela Olsova, writes in English) builds the site of her own web des
 - German texts say **"Webseite(n)"**, not "Website(s)". Hero line: "Ich gestalte Webseiten, die in Erinnerung bleiben" /
   "I create websites that people remember", in the logo serif, white with a purple glow, no full stop.
 - **No sentence dashes (– or —) in visible texts** (they look AI-written). Use a comma or a colon.
-- Prices (regular from 1 December 2026): Spark 2'500, Spell 4'500, Grand illusion 6'500 CHF. Pflegeplan ab CHF 90 pro Monat. Payment 80/20.
-  Spell: "Logo- und Visitenkarten-Design in 5 Varianten". Grand illusion: whole brand identity (logo and business cards in 5 variants,
-  colours, fonts, style guide) and a 30-day Instagram plan with 30 post designs (no Reels video).
+- Prices (since 12 December 2026, "ab" prices): Spark 4'800, Spell 6'800, Grand illusion 8'600 CHF. Pflegeplan ab CHF 90 pro Monat. Payment 80/20.
+  Spark: one page, German and English, texts written by Michelle. Spell: "Logo- und Visitenkarten-Design in 3 Varianten". Grand illusion: whole brand
+  identity (logo and business cards in 5 variants, colours, fonts, style guide) and a 30-day Instagram plan with 30 post designs (no Reels video).
+  The Black Friday launch offer (November 2026) is gone from the page.
 - Impressum: Michaela Olsova, Albisriederstrasse 90, 8003 Zürich, magic@simsalabit.ch. **No legal form** (she is not an Einzelunternehmen yet).
   The phone number appears only in the Impressum.
 - No list of target regions; only "Zürich, Schweiz" in the footer.

@@ -240,19 +240,12 @@ body.bee-on .bee-ph { opacity: 0; animation: none; }
 .s3 .bp { left: 34%; top: 44%; }
 .s3 .text { position: relative; z-index: 2; margin-left: 8vw; padding-top: 8.5vh; width: min(520px,42vw); }
 .s3 .title { margin-top: 24px; }
-.bfb { position: absolute; z-index: 4; top: -60px; right: -10px; width: 122px; height: 122px; border-radius: 50%; background: var(--violet-dk); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; transform: rotate(-10deg); box-shadow: 0 0 0 2px var(--violet-lt), 0 24px 54px -16px rgba(91,61,245,.75); }
-.bfb::before { content: ""; position: absolute; inset: -10px; border-radius: 50%; border: 1.5px dashed rgba(91,61,245,.7); animation: spin 16s linear infinite; }
-.bfb svg { width: 18px; height: 18px; margin-bottom: 3px; fill: var(--violet-lt); }
-.bfb b { font-weight: 800; font-size: 17px; line-height: 1; letter-spacing: .06em; }
-.bfb span { margin-top: 5px; font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 11.5px; font-weight: 500; color: #ff7ac8; }
 .plans { position: relative; z-index: 3; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 22px; align-items: stretch; max-width: 1180px; margin: 10vh auto 0; padding: 0 var(--pad); }
 .plan { position: relative; display: flex; flex-direction: column; padding: 30px 28px 28px; border-radius: 24px; background: rgba(255,255,255,.66); border: 1px solid rgba(255,255,255,.9); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); box-shadow: 0 30px 60px rgba(60,40,140,.12); }
 .plan h3 { font-size: 26px; font-weight: 700; letter-spacing: -.02em; color: var(--title); }
 .plan .tag { margin-top: 6px; font-size: 14px; line-height: 1.45; color: var(--muted); }
-.bft { align-self: flex-start; margin-top: 18px; padding: 4px 10px; border-radius: 99px; background: var(--title); color: #fff; font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 11.5px; font-weight: 500; }
 .price { margin-top: 10px; color: var(--title); font-weight: 800; font-size: clamp(34px,3vw,44px); letter-spacing: -.035em; line-height: 1; white-space: nowrap; }
 .price small { font-size: 15px; font-weight: 500; letter-spacing: 0; margin-right: 4px; color: var(--muted); }
-.later { margin-top: 10px; font-size: 13px; line-height: 1.45; color: var(--muted); }
 .plan ul { list-style: none; margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(13,11,26,.1); display: grid; gap: 10px; }
 .plan li { display: flex; gap: 10px; font-size: 14.5px; line-height: 1.45; }
 .plan .star { width: 11px; height: 11px; }
@@ -262,16 +255,12 @@ body.bee-on .bee-ph { opacity: 0; animation: none; }
 .plan--rec .price { color: #fff; }
 .plan--rec .chip { background: #fff; color: var(--title); }
 .plan--rec h3 { color: #fff; }
-.plan--rec .tag, .plan--rec .later, .plan--rec .price small { color: rgba(240,234,255,.72); }
-.plan--rec .bft { background: rgba(255,255,255,.16); }
+.plan--rec .tag, .plan--rec .price small { color: rgba(240,234,255,.72); }
 .plan--rec ul { border-top-color: rgba(255,255,255,.14); }
 .plan--rec .star { fill: var(--violet-lt); }
 .chip { position: absolute; top: -13px; left: 26px; padding: 5px 13px; border-radius: 99px; background: var(--violet); color: #fff; font-size: 12.5px; font-weight: 600; }
 .notes { position: relative; z-index: 3; max-width: 1180px; margin: 34px auto 0; padding: 0 var(--pad); display: grid; gap: 8px; font-size: 13.5px; line-height: 1.6; color: var(--muted); }
 .notes strong { color: var(--ink); font-weight: 600; }
-.reg-now { display: none; }
-.after .bf, .after .later, .after .bfb, .after .bft { display: none; }
-.after .reg-now { display: inline; }
 
 /* CONTACT (flower right, in the space between the button and the logo) */
 .foot { background: #e7e3fb; height: auto; min-height: 0; z-index: 1; padding: 4.9vh var(--pad) 22px; }
@@ -418,8 +407,6 @@ body.kf-open { overflow: hidden; }
   .sr .text { margin: 0; width: auto; padding: 50vh 18px 4vh; }
   .s3 .text { margin: 0; width: auto; padding: 32vh 18px 0; }
   .s3 .flower--passion { width: 78vw; }
-  .bfb { top: -54px; right: -6px; width: 108px; height: 108px; }
-  .bfb b { font-size: 15px; }
   .plans { margin-top: 88px; padding: 0 18px; }
   .notes { padding: 0 18px; }
   .foot { padding: 3.6vh 18px 18px; }
@@ -545,25 +532,21 @@ body.kf-open { overflow: hidden; }
     <div class="text">
       <div class="num reveal" aria-hidden="true">05</div>
       <h2 class="title reveal d1" data-k="pt">Wählen Sie <br>Ihren Zauber</h2>
-      <p class="copy reveal d2 bf" data-k="pbf"><strong>Black-Friday-Lancierungspreise</strong> für Projekte, die bis zum 30. November 2026 gebucht werden. Ab dem 1. Dezember gelten die regulären Preise.</p>
-      <p class="copy reveal d2 reg-now" data-k="preg">Drei Pakete, je ein fester Preis. Wählen Sie das passende, um den Rest kümmere ich mich.</p>
+      <p class="copy reveal d2" data-k="preg">Drei Pakete, je ein fester Preis. Wählen Sie das passende, um den Rest kümmere ich mich.</p>
     </div>
 
     <div class="plans" id="plans">
       <article class="plan reveal d1" id="plan-spark">
         <i class="perch" aria-hidden="true"></i>
-        <div class="bfb" role="img" aria-label="Black Friday"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#spark"/></svg><b>BLACK</b><b>FRIDAY</b><span data-k="bfs">Zauberpreise</span></div>
         <h3>Spark</h3>
         <p class="tag" data-k="a0">Ein schneller, schöner Start</p>
-        <span class="bft">Black Friday</span>
-        <p class="price"><small data-k="from">ab</small>CHF <span class="bf" data-k="a1">1’888</span><span class="reg-now" data-k="a2">2’500</span></p>
-        <p class="later" data-k="a3">Regulärer Preis ab 1. Dezember: <span style="white-space: nowrap">CHF 2’500</span></p>
+        <p class="price"><small data-k="from">ab</small>CHF <span data-k="a2">4’800</span></p>
         <ul>
           <li><svg class="star"><use href="#st"/></svg><span data-k="a4">Eine Seite mit Bewegungseffekten</span></li>
-          <li><svg class="star"><use href="#st"/></svg><span data-k="a5">Auf Deutsch</span></li>
+          <li><svg class="star"><use href="#st"/></svg><span data-k="a5">Auf Deutsch und Englisch</span></li>
           <li><svg class="star"><use href="#st"/></svg><span data-k="a6">WhatsApp-Buchungsknopf</span></li>
           <li><svg class="star"><use href="#st"/></svg><span data-k="a7">Google Search Console eingerichtet</span></li>
-          <li><svg class="star"><use href="#st"/></svg><span data-k="a8">Sie liefern die Texte</span></li>
+          <li><svg class="star"><use href="#st"/></svg><span data-k="a8">Texte für Sie geschrieben</span></li>
         </ul>
         <p class="time" data-k="a9">Fertig in 1 Woche</p>
         <a class="join" href="#anfrage" data-form="Spark"><i><svg><use href="#chev"/></svg></i><span data-k="a10">Spark wählen</span></a>
@@ -574,16 +557,14 @@ body.kf-open { overflow: hidden; }
         <span class="chip" data-k="rec">Empfohlen</span>
         <h3>Spell</h3>
         <p class="tag" data-k="b0">Der volle Zauber für die meisten Geschäfte</p>
-        <span class="bft">Black Friday</span>
-        <p class="price"><small data-k="from2">ab</small>CHF <span class="bf" data-k="b1">3’333</span><span class="reg-now" data-k="b2">4’500</span></p>
-        <p class="later" data-k="b3">Regulärer Preis ab 1. Dezember: <span style="white-space: nowrap">CHF 4’500</span></p>
+        <p class="price"><small data-k="from2">ab</small>CHF <span data-k="b2">6’800</span></p>
         <ul>
           <li><svg class="star"><use href="#st"/></svg><span data-k="b4">Bis zu 5 Seiten mit Bewegungseffekten</span></li>
           <li><svg class="star"><use href="#st"/></svg><span data-k="b5">Auf Deutsch und Englisch</span></li>
           <li><svg class="star"><use href="#st"/></svg><span data-k="b6">Online-Buchungssystem</span></li>
           <li><svg class="star"><use href="#st"/></svg><span data-k="b7">Google-Unternehmensprofil eingerichtet</span></li>
           <li><svg class="star"><use href="#st"/></svg><span data-k="b8">Texte für Sie geschrieben</span></li>
-          <li><svg class="star"><use href="#st"/></svg><span data-k="b9">Logo- und Visitenkarten-Design in 5 Varianten</span></li>
+          <li><svg class="star"><use href="#st"/></svg><span data-k="b9">Logo- und Visitenkarten-Design in 3 Varianten</span></li>
         </ul>
         <p class="time" data-k="b10">Fertig in 2 bis 3 Wochen</p>
         <a class="join" href="#anfrage" data-form="Spell"><i><svg><use href="#chev"/></svg></i><span data-k="b11">Spell wählen</span></a>
@@ -593,9 +574,7 @@ body.kf-open { overflow: hidden; }
         <i class="perch" aria-hidden="true"></i>
         <h3>Grand illusion</h3>
         <p class="tag" data-k="c0">Ihre ganze Marke, von A bis Z</p>
-        <span class="bft">Black Friday</span>
-        <p class="price"><small data-k="from3">ab</small>CHF <span class="bf" data-k="c1">5’555</span><span class="reg-now" data-k="c2">6’500</span></p>
-        <p class="later" data-k="c3">Regulärer Preis ab 1. Dezember: <span style="white-space: nowrap">CHF 6’500</span></p>
+        <p class="price"><small data-k="from3">ab</small>CHF <span data-k="c2">8’600</span></p>
         <ul>
           <li><svg class="star"><use href="#st"/></svg><span data-k="c4">Bis zu 8 Seiten mit Bewegungseffekten</span></li>
           <li><svg class="star"><use href="#st"/></svg><span data-k="c5">Auf Deutsch, Englisch und Französisch</span></li>
@@ -790,8 +769,6 @@ body.kf-open { overflow: hidden; }
   window.beeSay('waiting for the 3D engine');
   setTimeout(() => { if (!window.beeStarted) window.beeSay('the 3D engine (three.js) could not load'); }, 8000);
 
-  // Launch prices switch to regular prices on 1 December 2026, Zurich time
-  if (Date.now() >= Date.parse('2026-12-01T00:00:00+01:00')) document.getElementById('prices').classList.add('after');
 
   // ---------- Review slider: one review per swipe, dots and arrow keys ----------
   const qBox = document.getElementById('quotes');
@@ -867,17 +844,12 @@ body.kf-open { overflow: hidden; }
     q2: 'Thank you for a great collaboration: excellent communication, a professional approach and guidance throughout the whole project, all at a very high level. Always on time and ready to answer every question. A real treasure chest of creative ideas. The website exceeded my expectations. Michaela took care of not just the website but also the domain, hosting, email, the flyer design, business cards and the Google account. I didn’t have to worry about anything. I can recommend Michaela to anyone who needs their online projects in good hands.',
     q3: 'Michaela has made two websites for me, and each one exceeded my expectations. All my friends and family asked me who made the websites for my online shops. The cooperation was very professional, friendly and full of creative ideas. I can highly recommend Michaela as the go-to person for any web design.',
     q2r: 'Roofing contractor', q3r: 'Two online shops', qaria: 'Client reviews', qdot: 'Review',
-    bfs: 'magic prices',
     pt: 'Pick your <br>spell',
-    pbf: '<strong>Black Friday launch prices</strong> for projects booked by 30 November 2026. Regular prices apply from 1 December.',
     preg: 'Three packages, one fixed price each. Pick the one that fits, and I take care of the rest.',
     from: 'from', from2: 'from', from3: 'from', rec: 'Recommended',
-    a0: 'A quick, beautiful start', a1: '1,888', a2: '2,500', a3: 'Regular price from 1 December: <span style="white-space: nowrap">CHF 2,500</span>',
-    a4: 'One page with motion effects', a5: 'In German', a6: 'WhatsApp booking button', a7: 'Google Search Console set up', a8: 'You send me the texts', a9: 'Ready in 1 week', a10: 'Choose Spark',
-    b0: 'The full spell for most businesses', b1: '3,333', b2: '4,500', b3: 'Regular price from 1 December: <span style="white-space: nowrap">CHF 4,500</span>',
-    b4: 'Up to 5 pages with motion effects', b5: 'In German and English', b6: 'Online booking system', b7: 'Google Business Profile set up', b8: 'Texts written for you', b9: 'Logo and business card design in 5 variations', b10: 'Ready in 2 to 3 weeks', b11: 'Choose Spell',
-    c0: 'Your whole brand, start to finish', c1: '5,555', c2: '6,500', c3: 'Regular price from 1 December: <span style="white-space: nowrap">CHF 6,500</span>',
-    c4: 'Up to 8 pages with motion effects', c5: 'In German, English and French', c6: 'Online booking system', c7: 'Google Business Profile set up', c8: 'Texts written for you',
+    a0: 'A quick, beautiful start', a2: '4,800', a4: 'One page with motion effects', a5: 'In German and English', a6: 'WhatsApp booking button', a7: 'Google Search Console set up', a8: 'Texts written for you', a9: 'Ready in 1 week', a10: 'Choose Spark',
+    b0: 'The full spell for most businesses', b2: '6,800', b4: 'Up to 5 pages with motion effects', b5: 'In German and English', b6: 'Online booking system', b7: 'Google Business Profile set up', b8: 'Texts written for you', b9: 'Logo and business card design in 3 variations', b10: 'Ready in 2 to 3 weeks', b11: 'Choose Spell',
+    c0: 'Your whole brand, start to finish', c2: '8,600', c4: 'Up to 8 pages with motion effects', c5: 'In German, English and French', c6: 'Online booking system', c7: 'Google Business Profile set up', c8: 'Texts written for you',
     c9: 'Full brand identity: logo and business cards in 5 variations, colours, fonts and style guide', c10: '30-day Instagram plan with 30 post designs', c12: '3 months of care plan included', c13: 'Ready in 4 weeks', c14: 'Choose Grand illusion',
     n5: '<strong>Care plan</strong> from CHF 90 a month: hosting, updates and small changes.',
     n7: '<strong>Payment 80/20:</strong> you pay 80% when you book and 20% when the finished project is delivered.',
