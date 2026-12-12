@@ -246,6 +246,8 @@ body.bee-on .bee-ph { opacity: 0; animation: none; }
 .plan .tag { margin-top: 6px; font-size: 14px; line-height: 1.45; color: var(--muted); }
 .price { margin-top: 10px; color: var(--title); font-weight: 800; font-size: clamp(34px,3vw,44px); letter-spacing: -.035em; line-height: 1; white-space: nowrap; }
 .price small { font-size: 15px; font-weight: 500; letter-spacing: 0; margin-right: 4px; color: var(--muted); }
+/* the top package has no number on the page: the price is quoted per client */
+.price--ask { font-size: clamp(24px,2.1vw,31px); letter-spacing: -.025em; line-height: 1.15; padding: 7px 0 5px; }
 .plan ul { list-style: none; margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(13,11,26,.1); display: grid; gap: 10px; }
 .plan li { display: flex; gap: 10px; font-size: 14.5px; line-height: 1.45; }
 .plan .star { width: 11px; height: 11px; }
@@ -574,7 +576,7 @@ body.kf-open { overflow: hidden; }
         <i class="perch" aria-hidden="true"></i>
         <h3>Grand illusion</h3>
         <p class="tag" data-k="c0">Ihre ganze Marke, von A bis Z</p>
-        <p class="price"><small data-k="from3">ab</small>CHF <span data-k="c2">12’800</span></p>
+        <p class="price price--ask" data-k="c2">Preis auf Anfrage</p>
         <ul>
           <li><svg class="star"><use href="#st"/></svg><span data-k="c4">Bis zu 8 Seiten mit Bewegungseffekten</span></li>
           <li><svg class="star"><use href="#st"/></svg><span data-k="c5">Auf Deutsch, Englisch und Französisch</span></li>
@@ -846,10 +848,10 @@ body.kf-open { overflow: hidden; }
     q2r: 'Roofing contractor', q3r: 'Two online shops', qaria: 'Client reviews', qdot: 'Review',
     pt: 'Pick your <br>spell',
     preg: 'Three packages, one fixed price each. Pick the one that fits, and I take care of the rest.',
-    from: 'from', from2: 'from', from3: 'from', rec: 'Recommended',
+    from: 'from', from2: 'from', rec: 'Recommended',
     a0: 'A quick, beautiful start', a2: '4,800', a4: 'One page with motion effects', a5: 'In German and English', a6: 'WhatsApp booking button', a7: 'Google Search Console set up', a8: 'Texts written for you', a9: 'Ready in 1 week', a10: 'Choose Spark',
     b0: 'The full spell for most businesses', b2: '7,800', b4: 'Up to 5 pages with motion effects', b5: 'In German and English', b6: 'Online booking system', b7: 'Google Business Profile set up', b8: 'Texts written for you', b9: 'Logo and business card design in 3 variations', b10: 'Ready in 2 to 3 weeks', b11: 'Choose Spell',
-    c0: 'Your whole brand, start to finish', c2: '12,800', c4: 'Up to 8 pages with motion effects', c5: 'In German, English and French', c6: 'Online booking system', c7: 'Google Business Profile set up', c8: 'Texts written for you',
+    c0: 'Your whole brand, start to finish', c2: 'Price on request', c4: 'Up to 8 pages with motion effects', c5: 'In German, English and French', c6: 'Online booking system', c7: 'Google Business Profile set up', c8: 'Texts written for you',
     c9: 'Full brand identity: logo and business cards in 5 variations, colours, fonts and style guide', c10: '30-day Instagram plan with 30 post designs', c12: '3 months of care plan included', c13: 'Ready in 4 weeks', c14: 'Choose Grand illusion',
     n5: '<strong>Care plan</strong> from CHF 90 a month: hosting, updates and small changes.',
     n7: '<strong>Payment 80/20:</strong> you pay 80% when you book and 20% when the finished project is delivered.',
