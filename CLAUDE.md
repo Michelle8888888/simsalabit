@@ -35,7 +35,7 @@ Michelle (Michaela Olsova, writes in English) builds the site of her own web des
 - German texts say **"Webseite(n)"**, not "Website(s)". Hero line: "Ich gestalte Webseiten, die in Erinnerung bleiben" /
   "I create websites that people remember", in the logo serif, white with a purple glow, no full stop.
 - **No sentence dashes (– or —) in visible texts** (they look AI-written). Use a comma or a colon.
-- Prices (since 12 December 2026, "ab" prices): Spark 4'800, Spell 6'800, Grand illusion 8'600 CHF. Pflegeplan ab CHF 90 pro Monat. Payment 80/20.
+- Prices (since 12 December 2026, "ab" prices): Spark 4'800, Spell 7'800, Grand illusion 12'800 CHF. Pflegeplan ab CHF 90 pro Monat. Payment 80/20.
   Spark: one page, German and English, texts written by Michelle. Spell: "Logo- und Visitenkarten-Design in 3 Varianten". Grand illusion: whole brand
   identity (logo and business cards in 5 variants, colours, fonts, style guide) and a 30-day Instagram plan with 30 post designs (no Reels video).
   The Black Friday launch offer (November 2026) is gone from the page.
